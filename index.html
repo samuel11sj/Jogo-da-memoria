@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jogo da Memória</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Tela inicial - nome do jogador -->
+  <div id="startScreen" class="overlay active">
+    <h1>Bem-vindo ao Jogo da Memória!</h1>
+    <label for="playerName">Digite seu nome:</label>
+    <input type="text" id="playerName" placeholder="Seu nome" />
+    <button id="startBtn">Confirmar</button>
+  </div>
+
+  <!-- Tela escolha dificuldade -->
+  <div id="difficultyScreen" class="overlay">
+    <h2>Escolha a dificuldade</h2>
+    <button data-level="4">Fácil (4x4)</button>
+    <button data-level="6">Médio (6x6)</button>
+    <button data-level="8">Difícil (8x8)</button>
+  </div>
+
+  <!-- Jogo -->
+  <div id="gameContainer" class="hidden">
+    <div id="info">
+      <span>Jogador: <strong id="playerDisplay"></strong></span>
+      <span>Pontos: <strong id="scoreDisplay">0</strong></span>
+    </div>
+    <div id="gameBoard"></div>
+    <p id="message"></p>
+  </div>
+
+  <!-- Tela vitória -->
+  <div id="winScreen" class="overlay">
+    <h2>Parabéns <span id="winnerName"></span>!</h2>
+    <p>Você venceu com <span id="finalScore"></span> pontos!</p>
+    <button id="restartBtn">Jogar Novamente</button>
+  </div>
+
+  <!-- Ranking -->
+  <div id="rankingScreen" class="overlay">
+    <h2>Ranking - Top 5</h2>
+    <ol id="rankingList"></ol>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
